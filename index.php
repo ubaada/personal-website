@@ -305,6 +305,13 @@
             <div id="projects">
                 <h1>Projects</h1>
                 <p>
+                    <a href="https://huggingface.co/ubaada/kimodo-qwen3-0.6b-adapter">Kimodo Qwen Adapter:</a><br>
+                    An adapter for Qwen 0.6B to use it with Nvidia's Kimodo model to generate animations for 3D humanoid
+                    figures. Replaces the unnecessarily large Llama 8B model.
+                    (<a href="https://github.com/ubaada/kimodo-qwen-adapter">GitHub</a>)
+                </p>
+
+                <p>
                     <a href="https://www.wordmap.ubaada.com/">Word Map:</a><br>
                     Maps how machine learning models associate word with different cultures and countries in vector
                     space.
